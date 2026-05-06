@@ -1,0 +1,1902 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="description" content="Supreme Oaks Institute of Professional Studies - Empowering students with global skills.">
+  <title>SUPREME OAKS INSTITUTE OF PROFESSIONAL STUDIES</title>
+  
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  
+  <style>
+    :root {
+      --sky: #0ea5e9;
+      --sky-dark: #0284c7;
+      --sky-light: #e0f2fe;
+      --orange: #f97316;
+      --orange-dark: #ea580c;
+      --black: #0f172a;
+      --white: #ffffff;
+      --gray: #64748b;
+      --gray-light: #f1f5f9;
+      --border: #e2e8f0;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Poppins', sans-serif;
+      color: var(--black);
+      background: var(--white);
+      overflow-x: hidden;
+      line-height: 1.6;
+    }
+
+    /* ── NAVBAR ── */
+    nav {
+      position: auto; top: 0; left: 0; right: 0; z-index: 1000;
+      background: rgba(255,255,255,0.97);
+      backdrop-filter: blur(12px);
+      border-bottom: 2px solid var(--sky-light);
+      box-shadow: 0 2px 20px rgba(14,165,233,0.1);
+    }
+    .nav-inner {
+      max-width: 1200px; margin: 0 auto;
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 0 1.5rem; height: 70px;
+    }
+    .logo { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+    .logo-img {
+      height: 50px; width: auto; object-fit: contain;
+      display: block; max-width: 100%;
+    }
+    .logo-text { display: flex; flex-direction: column; line-height: 1.1; }
+    .logo-name { font-family: 'Playfair Display', serif; font-size: 1.1rem; font-weight: 800; color: var(--sky-dark); }
+    .logo-tag { font-size: 0.6rem; color: var(--orange); font-weight: 600; letter-spacing: 0.5px; text-transform: uppercase; }
+    .nav-links { display: flex; align-items: center; gap: 0.2rem; list-style: none; }
+    .nav-links a {
+      text-decoration: none; color: var(--black);
+      font-size: 0.88rem; font-weight: 500;
+      padding: 0.45rem 0.9rem; border-radius: 8px;
+      transition: all 0.2s;
+    }
+    .nav-links a:hover, .nav-links a.active { color: var(--sky-dark); background: var(--sky-light); }
+    .nav-cta {
+      background: linear-gradient(135deg, var(--orange), var(--orange-dark)) !important;
+      color: white !important; border-radius: 8px !important;
+      padding: 0.5rem 1.1rem !important; font-weight: 600 !important;
+    }
+    .nav-cta:hover { opacity: 0.9; transform: translateY(-1px); box-shadow: 0 4px 12px rgba(249,115,22,0.4); }
+    .hamburger {
+      display: none; flex-direction: column; gap: 5px; cursor: pointer;
+      background: none; border: none; padding: 5px;
+    }
+    .hamburger span { display: block; width: 25px; height: 2px; background: var(--black); border-radius: 2px; transition: all 0.3s; }
+    .mobile-menu {
+      display: none; position: fixed; top: 70px; left: 0; right: 0;
+      background: white; border-bottom: 2px solid var(--sky-light);
+      padding: 1rem 1.5rem 1.5rem; z-index: 999;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    }
+    .mobile-menu.open { display: block; }
+    .mobile-menu a {
+      display: block; padding: 0.7rem 0;
+      text-decoration: none; color: var(--black); font-weight: 500;
+      border-bottom: 1px solid var(--border); font-size: 0.95rem;
+    }
+    .mobile-menu a:last-child { border-bottom: none; }
+
+    /* ── HERO ── */
+    .hero {
+      min-height: 100vh;
+      background: linear-gradient(135deg, #0f172a 0%, #0c4a6e 50%, #0ea5e9 100%);
+      display: flex; align-items: center; position: relative; overflow: hidden;
+      padding-top: 70px;
+    }
+    .hero::before {
+      content: ''; position: absolute; inset: 0;
+      background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Ccircle cx='30' cy='30' r='4'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    }
+    .hero-orb { position: absolute; border-radius: 50%; filter: blur(80px); pointer-events: none; }
+    .orb1 { width: 400px; height: 400px; background: rgba(249,115,22,0.15); top: -100px; right: -100px; }
+    .orb2 { width: 300px; height: 300px; background: rgba(14,165,233,0.2); bottom: -50px; left: -50px; }
+    .hero-inner {
+      max-width: 1200px; margin: 0 auto; padding: 4rem 1.5rem;
+      display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center;
+      position: relative; z-index: 1;
+    }
+    .hero-badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(249,115,22,0.15); border: 1px solid rgba(249,115,22,0.3);
+      color: #fbbf24; padding: 0.4rem 1rem; border-radius: 50px;
+      font-size: 0.8rem; font-weight: 600; letter-spacing: 0.5px;
+      margin-bottom: 1.2rem;
+    }
+    .hero h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2rem, 4vw, 3.2rem);
+      color: white; line-height: 1.2; margin-bottom: 1.2rem;
+    }
+    .hero h1 span { color: var(--orange); }
+    .hero p { color: rgba(255,255,255,0.75); font-size: 1rem; line-height: 1.8; margin-bottom: 2rem; }
+    .hero-btns { display: flex; gap: 1rem; flex-wrap: wrap; }
+    .btn-primary {
+      background: linear-gradient(135deg, var(--orange), var(--orange-dark));
+      color: white; padding: 0.85rem 2rem; border-radius: 10px;
+      text-decoration: none; font-weight: 700; font-size: 0.95rem;
+      transition: all 0.3s; box-shadow: 0 4px 20px rgba(249,115,22,0.4);
+      display: inline-flex; align-items: center; gap: 8px; border: none; cursor: pointer;
+    }
+    .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 8px 30px rgba(249,115,22,0.5); }
+    .btn-outline {
+      border: 2px solid rgba(255,255,255,0.3); color: white;
+      padding: 0.85rem 2rem; border-radius: 10px; text-decoration: none;
+      font-weight: 600; font-size: 0.95rem; transition: all 0.3s;
+      display: inline-flex; align-items: center; gap: 8px;
+    }
+    .btn-outline:hover { background: rgba(255,255,255,0.1); border-color: white; }
+    .hero-visual { position: relative; display: flex; justify-content: center; align-items: center; }
+    .hero-img-wrap {
+      width: 100%; max-width: 440px; border-radius: 20px; overflow: hidden;
+      box-shadow: 0 30px 80px rgba(0,0,0,0.4);
+      border: 3px solid rgba(255,255,255,0.1); position: relative;
+    }
+    .hero-img-wrap img { width: 100%; height: 380px; object-fit: cover; display: block; }
+    .hero-stat-cards { position: absolute; bottom: -20px; left: -20px; display: flex; flex-direction: column; gap: 10px; }
+    .stat-card {
+      background: white; border-radius: 12px;
+      padding: 0.7rem 1rem; box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+      display: flex; align-items: center; gap: 10px;
+    }
+    .stat-icon {
+      width: 36px; height: 36px; border-radius: 8px;
+      background: linear-gradient(135deg, var(--sky), var(--sky-dark));
+      display: flex; align-items: center; justify-content: center;
+      color: white; font-size: 0.9rem;
+    }
+    .stat-card.orange .stat-icon { background: linear-gradient(135deg, var(--orange), var(--orange-dark)); }
+    .stat-num { font-weight: 800; font-size: 1rem; color: var(--black); line-height: 1; }
+    .stat-label { font-size: 0.7rem; color: var(--gray); }
+
+    /* ── SECTIONS ── */
+    section { padding: 5rem 1.5rem; }
+    .section-inner { max-width: 1200px; margin: 0 auto; }
+    .section-tag {
+      display: inline-block;
+      background: var(--sky-light); color: var(--sky-dark);
+      font-size: 0.75rem; font-weight: 700; letter-spacing: 1.5px;
+      text-transform: uppercase; padding: 0.35rem 1rem; border-radius: 50px;
+      margin-bottom: 1rem;
+    }
+    .section-tag.orange { background: #fff7ed; color: var(--orange); }
+    .section-title {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(1.6rem, 3vw, 2.4rem);
+      color: var(--black); margin-bottom: 1rem; line-height: 1.3;
+    }
+    .section-title span { color: var(--sky-dark); }
+    .section-sub { color: var(--gray); font-size: 0.98rem; line-height: 1.8; max-width: 600px; }
+    .section-header { margin-bottom: 3rem; }
+    .section-header.center { text-align: center; }
+    .section-header.center .section-sub { margin: 0 auto; }
+
+    /* ── ABOUT ── */
+    #about { background: var(--gray-light); }
+    .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: start; }
+    .about-img { border-radius: 16px; overflow: hidden; box-shadow: 0 20px 60px rgba(0,0,0,0.12); position: relative; }
+    .about-img img { width: 100%; height: 420px; object-fit: cover; display: block; }
+    .about-img-badge {
+      position: absolute; bottom: 20px; right: 20px;
+      background: var(--orange); color: white;
+      padding: 0.8rem 1.2rem; border-radius: 12px;
+      text-align: center; box-shadow: 0 8px 24px rgba(249,115,22,0.4);
+    }
+    .about-img-badge strong { display: block; font-size: 1.5rem; font-weight: 800; }
+    .about-img-badge span { font-size: 0.7rem; font-weight: 600; letter-spacing: 0.5px; }
+    .mv-cards { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: 2rem 0; }
+    .mv-card {
+      background: white; border-radius: 12px; padding: 1.5rem;
+      border-left: 4px solid var(--sky); box-shadow: 0 4px 16px rgba(0,0,0,0.06);
+    }
+    .mv-card.vision { border-left-color: var(--orange); }
+    .mv-card h4 {
+      font-weight: 700; color: var(--sky-dark); margin-bottom: 0.5rem;
+      display: flex; align-items: center; gap: 8px; font-size: 0.95rem;
+    }
+    .mv-card.vision h4 { color: var(--orange); }
+    .mv-card p { font-size: 0.85rem; color: var(--gray); line-height: 1.7; }
+    .why-list { list-style: none; display: flex; flex-direction: column; gap: 0.8rem; }
+    .why-list li { display: flex; align-items: center; gap: 12px; font-size: 0.92rem; font-weight: 500; color: var(--black); }
+    .why-list li i {
+      width: 32px; height: 32px; border-radius: 8px;
+      background: linear-gradient(135deg, var(--sky), var(--sky-dark));
+      display: flex; align-items: center; justify-content: center;
+      color: white; font-size: 0.8rem; flex-shrink: 0;
+    }
+
+    /* ── WORKING ABROAD ── */
+    .abroad-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 1.5rem; margin-top: 2rem; }
+    .abroad-card {
+      background: white; border-radius: 16px; padding: 2rem 1.5rem;
+      text-align: center; border: 2px solid var(--border);
+      transition: all 0.3s; cursor: default; box-shadow: 0 4px 16px rgba(0,0,0,0.04);
+    }
+    .abroad-card:hover { border-color: var(--sky); transform: translateY(-4px); box-shadow: 0 12px 40px rgba(14,165,233,0.15); }
+    .abroad-flag-img { width: 60px; height: 40px; object-fit: cover; border-radius: 4px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); margin-bottom: 0.8rem; transition: transform 0.3s; }
+    .abroad-card:hover .abroad-flag-img { transform: scale(1.1); }
+    .abroad-card h4 { font-weight: 700; color: var(--black); margin-bottom: 0.4rem; }
+    .abroad-card p { font-size: 0.78rem; color: var(--gray); line-height: 1.6; }
+
+    /* ── COURSES ── */
+    #courses { background: white; }
+    .courses-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 1.5rem; }
+    .course-card {
+      background: white; border-radius: 16px; overflow: hidden;
+      border: 2px solid var(--border);
+      transition: all 0.3s; box-shadow: 0 4px 16px rgba(0,0,0,0.05);
+      display: flex; flex-direction: column;
+    }
+    .course-card:hover { border-color: var(--sky); transform: translateY(-5px); box-shadow: 0 16px 50px rgba(14,165,233,0.15); }
+    .course-img { width: 100%; height: 180px; object-fit: cover; display: block; }
+    .course-body { padding: 1.5rem; display: flex; flex-direction: column; flex-grow: 1; }
+    .course-card h3 { font-weight: 700; font-size: 1rem; color: var(--black); margin-bottom: 0.4rem; }
+    .course-card p { font-size: 0.82rem; color: var(--gray); line-height: 1.7; margin-bottom: 1rem; flex-grow: 1; }
+    .course-tag {
+      display: inline-block;
+      background: var(--sky-light); color: var(--sky-dark);
+      font-size: 0.72rem; font-weight: 600; padding: 0.25rem 0.7rem;
+      border-radius: 50px; margin-bottom: 0.8rem;
+    }
+
+    /* ── FEES TABLE ── */
+    #fees { background: var(--gray-light); }
+    .bank-details-box {
+      background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
+      border: 2px solid var(--sky); border-radius: 16px; padding: 2rem;
+      margin-bottom: 3rem; text-align: center; box-shadow: 0 8px 20px rgba(14,165,233,0.15);
+    }
+    .bank-details-box h3 { color: var(--sky-dark); font-family: 'Playfair Display', serif; font-size: 1.5rem; margin-bottom: 1.5rem; }
+    .bank-grid { display: flex; flex-wrap: wrap; justify-content: center; gap: 2rem; }
+    .bank-item { display: flex; flex-direction: column; align-items: center; min-width: 200px; }
+    .bank-item i { font-size: 1.5rem; color: var(--orange); margin-bottom: 0.5rem; }
+    .bank-label { font-size: 0.75rem; font-weight: 700; text-transform: uppercase; color: var(--gray); margin-bottom: 0.2rem; }
+    .bank-value { font-size: 1.1rem; font-weight: 700; color: var(--black); letter-spacing: 1px; }
+    .fees-wrapper { overflow-x: auto; border-radius: 16px; box-shadow: 0 8px 40px rgba(0,0,0,0.08); }
+    table { width: 100%; border-collapse: collapse; background: white; min-width: 1000px; }
+    thead { background: linear-gradient(135deg, var(--sky-dark), #0369a1); }
+    thead th { color: white; padding: 1rem 0.8rem; font-size: 0.75rem; font-weight: 600; letter-spacing: 0.5px; text-align: center; white-space: nowrap; }
+    thead th:first-child { text-align: left; padding-left: 1.5rem; border-radius: 16px 0 0 0; }
+    thead th:last-child { border-radius: 0 16px 0 0; }
+    tbody tr { border-bottom: 1px solid var(--border); transition: background 0.2s; }
+    tbody tr:hover { background: #f0f9ff; }
+    tbody tr:last-child { border-bottom: none; }
+    tbody td { padding: 1rem 0.8rem; font-size: 0.85rem; color: var(--black); text-align: center; }
+    tbody td:first-child { text-align: left; font-weight: 600; padding-left: 1.5rem; }
+    tfoot td {
+      background: #fff7ed; color: var(--orange-dark);
+      font-size: 0.78rem; padding: 0.8rem 1.5rem;
+      font-style: italic; text-align: center;
+      border-top: 2px solid var(--orange);
+    }
+
+    /* ── NEWS ── */
+    #news { background: white; }
+    .news-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 2rem; }
+    .news-card { border-radius: 16px; overflow: hidden; border: 2px solid var(--border); transition: all 0.3s; box-shadow: 0 4px 16px rgba(0,0,0,0.05); }
+    .news-card:hover { border-color: var(--sky); transform: translateY(-4px); box-shadow: 0 16px 50px rgba(14,165,233,0.12); }
+    .news-card img { width: 100%; height: 200px; object-fit: cover; display: block; }
+    .news-body { padding: 1.5rem; }
+    .news-date { font-size: 0.75rem; color: var(--orange); font-weight: 600; margin-bottom: 0.5rem; }
+    .news-card h3 { font-weight: 700; font-size: 1rem; color: var(--black); margin-bottom: 0.5rem; }
+    .news-card p { font-size: 0.83rem; color: var(--gray); line-height: 1.7; }
+
+    /* ── FAQ ── */
+    #faq { background: var(--gray-light); }
+    .faq-list { max-width: 800px; margin: 0 auto; display: flex; flex-direction: column; gap: 1rem; }
+    .faq-item { background: white; border-radius: 12px; border: 2px solid var(--border); overflow: hidden; transition: border-color 0.2s; }
+    .faq-item.open { border-color: var(--sky); }
+    .faq-q { padding: 1.2rem 1.5rem; cursor: pointer; display: flex; justify-content: space-between; align-items: center; font-weight: 600; font-size: 0.95rem; color: var(--black); user-select: none; }
+    .faq-q i { color: var(--sky); transition: transform 0.3s; flex-shrink: 0; margin-left: 1rem; }
+    .faq-item.open .faq-q i { transform: rotate(180deg); }
+    .faq-a { max-height: 0; overflow: hidden; transition: max-height 0.35s ease; }
+    .faq-a-inner { padding: 0 1.5rem 1.2rem; font-size: 0.88rem; color: var(--gray); line-height: 1.8; border-top: 1px solid var(--border); padding-top: 1rem; }
+    .faq-item.open .faq-a { max-height: 300px; }
+
+    /* ── CONTACT ── */
+    #contact { background: linear-gradient(135deg, #0f172a 0%, #0c4a6e 100%); color: white; }
+    .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: start; }
+    #contact .section-title { color: white; }
+    #contact .section-title span { color: var(--orange); }
+    #contact .section-sub { color: rgba(255,255,255,0.7); }
+    .contact-info { display: flex; flex-direction: column; gap: 1.2rem; margin-top: 2rem; }
+    .contact-item { display: flex; align-items: flex-start; gap: 1rem; }
+    .contact-item-icon {
+      width: 44px; height: 44px; border-radius: 10px; flex-shrink: 0;
+      background: rgba(14,165,233,0.15); border: 1px solid rgba(14,165,233,0.3);
+      display: flex; align-items: center; justify-content: center;
+      color: var(--sky); font-size: 1rem;
+    }
+    .contact-item h5 { font-size: 0.8rem; color: rgba(255,255,255,0.5); margin-bottom: 0.2rem; font-weight: 500; }
+    .contact-item p { font-size: 0.9rem; color: white; font-weight: 500; }
+    .social-row { display: flex; gap: 0.8rem; margin-top: 2rem; }
+    .social-btn { width: 44px; height: 44px; border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 1rem; color: white; text-decoration: none; transition: all 0.2s; }
+    .social-btn.fb { background: #1877f2; }
+    .social-btn.ig { background: linear-gradient(135deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888); }
+    .social-btn.wa { background: #25d366; }
+    .social-btn:hover { transform: translateY(-3px); box-shadow: 0 6px 20px rgba(0,0,0,0.3); }
+    .contact-form { background: white; border-radius: 16px; padding: 2.5rem; }
+    .form-group { margin-bottom: 1.2rem; }
+    .form-group label { display: block; font-size: 0.82rem; font-weight: 600; color: var(--black); margin-bottom: 0.5rem; }
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%; padding: 0.8rem 1rem;
+      border: 2px solid var(--border); border-radius: 10px;
+      font-family: 'Poppins', sans-serif; font-size: 0.88rem; color: var(--black);
+      transition: border-color 0.2s; background: var(--gray-light); outline: none;
+    }
+    .form-group input:focus, .form-group select:focus, .form-group textarea:focus { border-color: var(--sky); background: white; }
+    .form-group textarea { height: 110px; resize: vertical; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+    .submit-btn {
+      width: 100%; padding: 1rem; border: none; border-radius: 10px;
+      background: linear-gradient(135deg, var(--orange), var(--orange-dark));
+      color: white; font-weight: 700; font-size: 1rem; cursor: pointer;
+      font-family: 'Poppins', sans-serif;
+      transition: all 0.3s; box-shadow: 0 4px 16px rgba(249,115,22,0.4);
+    }
+    .submit-btn:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(249,115,22,0.5); }
+
+    /* ── MAP BAR ── */
+    .map-bar { background: var(--sky-light); padding: 1.5rem; text-align: center; border-top: 2px solid var(--border); }
+    .map-bar p { color: var(--sky-dark); font-weight: 600; font-size: 0.9rem; }
+    .map-bar p i { margin-right: 6px; color: var(--orange); }
+
+    /* ── FOOTER ── */
+    footer { background: #0f172a; color: rgba(255,255,255,0.6); padding: 3rem 1.5rem 1.5rem; }
+    .footer-inner { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 3rem; margin-bottom: 2.5rem; }
+    .footer-about p { font-size: 0.85rem; line-height: 1.8; margin-top: 1rem; }
+    .footer-col h5 { color: white; font-weight: 700; margin-bottom: 1rem; font-size: 0.95rem; position: relative; padding-bottom: 0.5rem; }
+    .footer-col h5::after { content: ''; position: absolute; left: 0; bottom: 0; width: 30px; height: 2px; background: var(--orange); }
+    .footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 0.5rem; }
+    .footer-col ul li a { color: rgba(255,255,255,0.55); text-decoration: none; font-size: 0.85rem; transition: color 0.2s; }
+    .footer-col ul li a:hover { color: var(--sky); }
+    .footer-bottom { max-width: 1200px; margin: 0 auto; border-top: 1px solid rgba(255,255,255,0.08); padding-top: 1.5rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; font-size: 0.8rem; }
+    .footer-bottom a { color: var(--sky); text-decoration: none; }
+
+    /* ── TOAST ── */
+    .toast {
+      position: fixed; bottom: 2rem; right: 2rem;
+      background: var(--sky-dark); color: white;
+      padding: 1rem 1.5rem; border-radius: 12px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+      transform: translateY(100px); opacity: 0;
+      transition: all 0.4s; z-index: 9999; font-size: 0.9rem; font-weight: 500;
+    }
+    .toast.show { transform: translateY(0); opacity: 1; }
+
+    /* ── BACK TO TOP ── */
+    #back-top {
+      position: fixed; bottom: 2rem; left: 2rem;
+      width: 44px; height: 44px; border-radius: 10px;
+      background: linear-gradient(135deg, var(--sky), var(--sky-dark));
+      color: white; display: flex; align-items: center; justify-content: center;
+      cursor: pointer; box-shadow: 0 4px 16px rgba(14,165,233,0.4);
+      transition: all 0.3s; opacity: 0; pointer-events: none; z-index: 900; border: none;
+    }
+    #back-top.visible { opacity: 1; pointer-events: all; }
+    #back-top:hover { transform: translateY(-3px); }
+
+    /* ── ANIMATIONS ── */
+    .fade-in { opacity: 0; transform: translateY(20px); transition: opacity 0.6s, transform 0.6s; }
+    .fade-in.visible { opacity: 1; transform: translateY(0); }
+
+    /* ── MODAL OVERLAY ── */
+    .modal-overlay {
+      position: fixed; inset: 0; z-index: 2000;
+      background: rgba(15,23,42,0.7); backdrop-filter: blur(6px);
+      display: flex; align-items: center; justify-content: center;
+      padding: 1.5rem; opacity: 0; pointer-events: none; transition: opacity 0.3s;
+    }
+    .modal-overlay.open { opacity: 1; pointer-events: all; }
+    .modal-box {
+      background: white; border-radius: 20px;
+      width: 100%; max-width: 700px;
+      box-shadow: 0 30px 80px rgba(0,0,0,0.3); overflow: hidden;
+      transform: translateY(30px) scale(0.97);
+      transition: transform 0.35s cubic-bezier(.34,1.56,.64,1);
+      max-height: 90vh; overflow-y: auto;
+    }
+    .modal-overlay.open .modal-box { transform: translateY(0) scale(1); }
+    .modal-header {
+      background: linear-gradient(135deg, var(--sky-dark), #0369a1);
+      padding: 1.5rem 2rem;
+      display: flex; align-items: center; justify-content: space-between;
+      position: sticky; top: 0; z-index: 10;
+    }
+    .modal-header-left { display: flex; align-items: center; gap: 14px; }
+    .modal-title { color: white; }
+    .modal-title h3 { font-weight: 800; font-size: 1.2rem; line-height: 1.2; }
+    .modal-title p { font-size: 0.78rem; color: rgba(255,255,255,0.75); margin-top: 2px; }
+    .modal-close {
+      width: 36px; height: 36px; border-radius: 8px;
+      background: rgba(255,255,255,0.15); border: none;
+      color: white; font-size: 1rem; cursor: pointer;
+      display: flex; align-items: center; justify-content: center;
+      transition: background 0.2s; flex-shrink: 0;
+    }
+    .modal-close:hover { background: rgba(255,255,255,0.3); }
+    .modal-body { padding: 2rem; }
+    .modal-summary { display: grid; grid-template-columns: 1fr; gap: 1rem; margin-bottom: 1.8rem; }
+    .summary-card { background: var(--gray-light); border-radius: 12px; padding: 1rem; text-align: center; border: 2px solid var(--border); }
+    .summary-card .s-label { font-size: 0.72rem; color: var(--gray); font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 0.4rem; }
+    .summary-card .s-val { font-size: 1.2rem; font-weight: 800; color: var(--black); }
+    .modal-table-wrap { overflow-x: auto; border-radius: 12px; border: 2px solid var(--border); margin-bottom: 1.5rem; }
+    .modal-table { width: 100%; border-collapse: collapse; min-width: 500px; }
+    .modal-table thead { background: var(--gray-light); }
+    .modal-table thead th { color: var(--black); padding: 0.85rem 1rem; font-size: 0.82rem; font-weight: 700; text-align: left; }
+    .modal-table tbody tr { border-bottom: 1px solid var(--border); }
+    .modal-table tbody tr:last-child { border-bottom: none; }
+    .modal-table tbody td { padding: 0.9rem 1rem; font-size: 0.9rem; text-align: left; color: var(--gray); }
+    .modal-table tbody td.fee-val { text-align: right; font-weight: 600; color: var(--black); }
+    .modal-table tbody tr.month-header td { background: #f0f9ff; font-weight: 700; color: var(--sky-dark); font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.5px; padding: 0.5rem 1rem; }
+    .modal-table tbody tr.month-total td { background: #fff7ed; font-weight: 700; color: var(--orange-dark); border-top: 1px dashed var(--orange); }
+    .modal-table tbody tr.month-total td.fee-val { color: var(--orange-dark); }
+    .modal-note { margin-top: 1.2rem; background: #fff7ed; border-radius: 10px; padding: 0.9rem 1.1rem; font-size: 0.8rem; color: var(--orange-dark); display: flex; gap: 8px; align-items: flex-start; }
+    .modal-note i { margin-top: 2px; flex-shrink: 0; }
+    .modal-enrol-btn {
+      display: block; width: 100%; margin-top: 1.5rem;
+      padding: 0.9rem; border: none; border-radius: 10px;
+      background: linear-gradient(135deg, var(--orange), var(--orange-dark));
+      color: white; font-weight: 700; font-size: 1rem; cursor: pointer;
+      font-family: 'Poppins', sans-serif;
+      transition: all 0.3s; box-shadow: 0 4px 16px rgba(249,115,22,0.3);
+      text-align: center; text-decoration: none;
+    }
+    .modal-enrol-btn:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(249,115,22,0.45); }
+    .view-fees-btn {
+      margin-top: auto;
+      background: transparent;
+      border: 2px solid var(--sky);
+      color: var(--sky);
+      padding: 0.5rem 1rem;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: 600;
+      transition: all 0.2s;
+      align-self: flex-start;
+    }
+    .view-fees-btn:hover { background: var(--sky); color: white; }
+
+    /* ── ADMIN AUTH MODAL ── */
+    .admin-overlay {
+      position: fixed; inset: 0; z-index: 9000;
+      background: rgba(15,23,42,0.85); backdrop-filter: blur(8px);
+      display: flex; align-items: center; justify-content: center;
+      padding: 1.5rem; opacity: 0; pointer-events: none; transition: opacity 0.3s;
+    }
+    .admin-overlay.open { opacity: 1; pointer-events: all; }
+    .admin-box {
+      background: white; border-radius: 20px;
+      width: 100%; max-width: 420px;
+      box-shadow: 0 30px 80px rgba(0,0,0,0.4);
+      transform: scale(0.95);
+      transition: transform 0.3s;
+      overflow: hidden;
+    }
+    .admin-overlay.open .admin-box { transform: scale(1); }
+    .admin-box-header {
+      background: linear-gradient(135deg, #0f172a, #1e3a5f);
+      padding: 1.5rem 2rem; text-align: center;
+    }
+    .admin-box-header h3 { color: white; font-family: 'Playfair Display', serif; font-size: 1.3rem; }
+    .admin-box-header p { color: rgba(255,255,255,0.6); font-size: 0.8rem; margin-top: 4px; }
+    .admin-box-body { padding: 2rem; }
+    .admin-box-body label { display: block; font-size: 0.82rem; font-weight: 600; color: var(--black); margin-bottom: 0.5rem; }
+    .admin-box-body input[type="password"] {
+      width: 100%; padding: 0.85rem 1rem; border: 2px solid var(--border);
+      border-radius: 10px; font-family: 'Poppins', sans-serif; font-size: 0.95rem;
+      color: var(--black); outline: none; transition: border-color 0.2s;
+      background: var(--gray-light); margin-bottom: 0.5rem;
+    }
+    .admin-box-body input[type="password"]:focus { border-color: var(--sky); background: white; }
+    .admin-error { color: #ef4444; font-size: 0.8rem; margin-bottom: 0.8rem; min-height: 1.2rem; }
+    .admin-login-btn {
+      width: 100%; padding: 0.9rem; border: none; border-radius: 10px;
+      background: linear-gradient(135deg, var(--sky), var(--sky-dark));
+      color: white; font-weight: 700; font-size: 0.95rem; cursor: pointer;
+      font-family: 'Poppins', sans-serif; transition: all 0.3s;
+    }
+    .admin-login-btn:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(14,165,233,0.4); }
+    .admin-cancel-btn {
+      width: 100%; padding: 0.7rem; border: 2px solid var(--border); border-radius: 10px;
+      background: transparent; color: var(--gray); font-weight: 600; font-size: 0.88rem;
+      cursor: pointer; font-family: 'Poppins', sans-serif; margin-top: 0.7rem; transition: all 0.2s;
+    }
+    .admin-cancel-btn:hover { border-color: var(--gray); color: var(--black); }
+
+    /* ── ADMIN EDIT BAR ── */
+    .admin-edit-bar {
+      display: none; position: fixed; top: 70px; left: 0; right: 0; z-index: 800;
+      background: linear-gradient(90deg, #0f172a, #1e3a5f);
+      padding: 0.6rem 1.5rem;
+      align-items: center; justify-content: space-between;
+      border-bottom: 2px solid var(--sky);
+    }
+    .admin-edit-bar.visible { display: flex; }
+    .admin-edit-bar span { color: rgba(255,255,255,0.8); font-size: 0.82rem; }
+    .admin-edit-bar span strong { color: var(--sky); }
+    .admin-edit-bar-btns { display: flex; gap: 0.6rem; align-items: center; }
+    .admin-edit-fees-btn {
+      background: rgba(14,165,233,0.2); border: 1px solid rgba(14,165,233,0.5);
+      color: #7dd3fc; padding: 0.35rem 0.9rem; border-radius: 8px;
+      cursor: pointer; font-size: 0.8rem; font-weight: 600;
+      font-family: 'Poppins', sans-serif; transition: all 0.2s;
+    }
+    .admin-edit-fees-btn:hover { background: rgba(14,165,233,0.4); }
+    .admin-logout-btn {
+      background: rgba(239,68,68,0.15); border: 1px solid rgba(239,68,68,0.4);
+      color: #fca5a5; padding: 0.35rem 0.9rem; border-radius: 8px;
+      cursor: pointer; font-size: 0.8rem; font-weight: 600;
+      font-family: 'Poppins', sans-serif; transition: all 0.2s;
+    }
+    .admin-logout-btn:hover { background: rgba(239,68,68,0.3); }
+
+    /* ── FEES EDITOR MODAL ── */
+    .fees-editor-overlay {
+      position: fixed; inset: 0; z-index: 8000;
+      background: rgba(15,23,42,0.85); backdrop-filter: blur(8px);
+      display: flex; align-items: flex-start; justify-content: center;
+      padding: 1.5rem; opacity: 0; pointer-events: none; transition: opacity 0.3s;
+      overflow-y: auto;
+    }
+    .fees-editor-overlay.open { opacity: 1; pointer-events: all; }
+    .fees-editor-box {
+      background: white; border-radius: 20px;
+      width: 100%; max-width: 900px;
+      box-shadow: 0 30px 80px rgba(0,0,0,0.4);
+      transform: translateY(30px);
+      transition: transform 0.35s cubic-bezier(.34,1.56,.64,1);
+      overflow: hidden; margin: auto;
+    }
+    .fees-editor-overlay.open .fees-editor-box { transform: translateY(0); }
+    .fees-editor-header {
+      background: linear-gradient(135deg, #0f172a, #1e3a5f);
+      padding: 1.5rem 2rem;
+      display: flex; align-items: center; justify-content: space-between;
+      position: sticky; top: 0; z-index: 10;
+    }
+    .fees-editor-header h3 { color: white; font-family: 'Playfair Display', serif; font-size: 1.3rem; }
+    .fees-editor-header p { color: rgba(255,255,255,0.6); font-size: 0.78rem; margin-top: 3px; }
+    .fees-editor-close {
+      width: 36px; height: 36px; border-radius: 8px;
+      background: rgba(255,255,255,0.15); border: none;
+      color: white; font-size: 1rem; cursor: pointer;
+      display: flex; align-items: center; justify-content: center;
+      transition: background 0.2s;
+    }
+    .fees-editor-close:hover { background: rgba(255,255,255,0.3); }
+    .fees-editor-body { padding: 2rem; }
+
+    /* Course tabs in editor */
+    .editor-tabs {
+      display: flex; flex-wrap: wrap; gap: 0.5rem;
+      margin-bottom: 2rem; border-bottom: 2px solid var(--border);
+      padding-bottom: 1rem;
+    }
+    .editor-tab {
+      padding: 0.45rem 1rem; border-radius: 8px; border: 2px solid var(--border);
+      cursor: pointer; font-size: 0.82rem; font-weight: 600; color: var(--gray);
+      background: white; transition: all 0.2s; font-family: 'Poppins', sans-serif;
+    }
+    .editor-tab:hover { border-color: var(--sky); color: var(--sky-dark); }
+    .editor-tab.active { background: var(--sky-dark); border-color: var(--sky-dark); color: white; }
+
+    /* Editor fields */
+    .editor-course-panel { display: none; }
+    .editor-course-panel.active { display: block; }
+    .editor-panel-title {
+      font-family: 'Playfair Display', serif; font-size: 1.1rem;
+      color: var(--black); margin-bottom: 0.4rem;
+    }
+    .editor-panel-sub { font-size: 0.82rem; color: var(--gray); margin-bottom: 1.5rem; }
+    .editor-fields-grid {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+      gap: 1rem; margin-bottom: 1.5rem;
+    }
+    .editor-field-group { display: flex; flex-direction: column; gap: 0.4rem; }
+    .editor-field-group label {
+      font-size: 0.75rem; font-weight: 700; color: var(--gray);
+      text-transform: uppercase; letter-spacing: 0.5px;
+    }
+    .editor-field-group label span {
+      font-size: 0.68rem; font-weight: 500; color: var(--sky-dark);
+      text-transform: none; letter-spacing: 0; display: block; margin-top: 1px;
+    }
+    .editor-field-group input[type="number"] {
+      width: 100%; padding: 0.7rem 0.9rem;
+      border: 2px solid var(--border); border-radius: 8px;
+      font-family: 'Poppins', sans-serif; font-size: 0.95rem; font-weight: 600;
+      color: var(--black); background: var(--gray-light); outline: none;
+      transition: border-color 0.2s;
+    }
+    .editor-field-group input[type="number"]:focus { border-color: var(--sky); background: white; }
+    .editor-field-group input[type="number"]:disabled {
+      background: #f8fafc; color: var(--gray); cursor: not-allowed;
+      border-style: dashed;
+    }
+
+    /* Attachment months toggle */
+    .editor-attachment-row {
+      display: flex; flex-wrap: wrap; gap: 0.6rem;
+      align-items: center; margin-bottom: 1.5rem;
+    }
+    .editor-attachment-row label {
+      font-size: 0.78rem; font-weight: 700; color: var(--gray);
+      text-transform: uppercase; letter-spacing: 0.5px; margin-right: 0.5rem;
+    }
+    .attach-month-btn {
+      padding: 0.35rem 0.8rem; border-radius: 6px; border: 2px solid var(--border);
+      cursor: pointer; font-size: 0.8rem; font-weight: 600; background: white;
+      color: var(--gray); font-family: 'Poppins', sans-serif; transition: all 0.2s;
+    }
+    .attach-month-btn.on { background: var(--orange); border-color: var(--orange); color: white; }
+
+    /* Live preview box */
+    .editor-preview-box {
+      background: var(--gray-light); border-radius: 12px; padding: 1.2rem 1.5rem;
+      border: 2px solid var(--border); margin-top: 0.5rem;
+    }
+    .editor-preview-title {
+      font-size: 0.72rem; font-weight: 700; text-transform: uppercase;
+      letter-spacing: 0.5px; color: var(--sky-dark); margin-bottom: 0.8rem;
+    }
+    .editor-preview-rows { display: flex; flex-direction: column; gap: 0.4rem; }
+    .editor-preview-row {
+      display: flex; justify-content: space-between; align-items: center;
+      font-size: 0.82rem; padding: 0.3rem 0; border-bottom: 1px solid var(--border);
+    }
+    .editor-preview-row:last-child { border-bottom: none; font-weight: 700; color: var(--orange-dark); }
+    .editor-preview-row span:last-child { font-weight: 600; }
+
+    /* Editor action buttons */
+    .editor-actions {
+      display: flex; gap: 1rem; margin-top: 2rem;
+      padding-top: 1.5rem; border-top: 2px solid var(--border);
+    }
+    .editor-apply-btn {
+      flex: 1; padding: 0.9rem; border: none; border-radius: 10px;
+      background: linear-gradient(135deg, var(--sky), var(--sky-dark));
+      color: white; font-weight: 700; font-size: 0.95rem; cursor: pointer;
+      font-family: 'Poppins', sans-serif; transition: all 0.3s;
+    }
+    .editor-apply-btn:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(14,165,233,0.4); }
+    .editor-reset-btn {
+      padding: 0.9rem 1.5rem; border: 2px solid var(--border); border-radius: 10px;
+      background: transparent; color: var(--gray); font-weight: 600; font-size: 0.88rem;
+      cursor: pointer; font-family: 'Poppins', sans-serif; transition: all 0.2s;
+    }
+    .editor-reset-btn:hover { border-color: var(--gray); color: var(--black); }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 1024px) { .footer-inner { grid-template-columns: 1fr 1fr; gap: 2rem; } }
+    @media (max-width: 768px) {
+      .nav-links { display: none; }
+      .hamburger { display: flex; }
+      .hero-inner { grid-template-columns: 1fr; gap: 2rem; }
+      .hero-visual { display: none; }
+      .about-grid { grid-template-columns: 1fr; }
+      .mv-cards { grid-template-columns: 1fr; }
+      .contact-grid { grid-template-columns: 1fr; }
+      .form-row { grid-template-columns: 1fr; }
+      .footer-inner { grid-template-columns: 1fr; gap: 1.5rem; }
+      .footer-bottom { flex-direction: column; text-align: center; }
+      section { padding: 3.5rem 1.2rem; }
+      .logo-name { font-size: 0.9rem; }
+      .editor-fields-grid { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 480px) {
+      .hero { padding-top: 70px; }
+      .hero-btns { flex-direction: column; }
+      .btn-primary, .btn-outline { text-align: center; justify-content: center; }
+      .abroad-grid { grid-template-columns: 1fr 1fr; }
+      .hero-stat-cards { display: none; }
+      .editor-fields-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ── ADMIN EDIT BAR ── -->
+<div class="admin-edit-bar" id="adminEditBar">
+  <span><i class="fas fa-lock-open" style="color:var(--sky);margin-right:6px"></i> <strong>Admin Mode Active</strong> — You can edit fees and site content.</span>
+  <div class="admin-edit-bar-btns">
+    <button class="admin-edit-fees-btn" id="openFeesEditorBtn"><i class="fas fa-edit"></i> Edit Fees</button>
+    <button class="admin-logout-btn" id="adminLogoutBtn"><i class="fas fa-sign-out-alt"></i> Lock &amp; Exit</button>
+  </div>
+</div>
+
+<!-- ── ADMIN AUTH MODAL ── -->
+<div class="admin-overlay" id="adminOverlay">
+  <div class="admin-box">
+    <div class="admin-box-header">
+      <h3><i class="fas fa-shield-alt" style="color:var(--sky);margin-right:8px"></i>Admin Access</h3>
+      <p>Enter your password to unlock edit mode</p>
+    </div>
+    <div class="admin-box-body">
+      <label for="adminPassword">Password</label>
+      <input type="password" id="adminPassword" placeholder="Enter admin password" autocomplete="off"/>
+      <div class="admin-error" id="adminError"></div>
+      <button class="admin-login-btn" id="adminLoginBtn"><i class="fas fa-unlock"></i> Unlock Edit Mode</button>
+      <button class="admin-cancel-btn" id="adminCancelBtn">Cancel</button>
+    </div>
+  </div>
+</div>
+
+<!-- ── FEES EDITOR MODAL ── -->
+<div class="fees-editor-overlay" id="feesEditorOverlay">
+  <div class="fees-editor-box">
+    <div class="fees-editor-header">
+      <div>
+        <h3><i class="fas fa-table" style="color:var(--sky);margin-right:8px"></i>Fees Editor</h3>
+        <p>Edit any figure below — changes update the fees table and modals instantly.</p>
+      </div>
+      <button class="fees-editor-close" id="feesEditorClose"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="fees-editor-body">
+      <div class="editor-tabs" id="editorTabs"></div>
+      <div id="editorPanels"></div>
+      <div class="editor-actions">
+        <button class="editor-apply-btn" id="editorApplyBtn"><i class="fas fa-check"></i> Apply Changes &amp; Update Table</button>
+        <button class="editor-reset-btn" id="editorResetBtn"><i class="fas fa-undo"></i> Reset to Defaults</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ── NAVBAR ── -->
+<nav id="navbar">
+  <div class="nav-inner">
+    <a href="#home" class="logo">
+      <img src="F:\SUPREME OAKS\SUPREME OAKS LOGO.jpeg" alt="Supreme Oaks Logo" class="logo-img"/>
+      <div class="logo-text">
+        <span class="logo-name">SUPREME OAKS INSTITUTE</span>
+        <span class="logo-tag">Of Professional Studies</span>
+      </div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#home" class="active">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#courses">Courses</a></li>
+      <li><a href="#news">News</a></li>
+      <li><a href="#faq">FAQ's</a></li>
+      <li><a href="#contact" class="nav-cta">Contact Us</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#courses">Courses</a>
+  <a href="#news">News</a>
+  <a href="#faq">FAQ's</a>
+  <a href="#contact">Contact Us</a>
+</div>
+
+<!-- ── HERO ── -->
+<section id="home" class="hero">
+  <div class="hero-orb orb1"></div>
+  <div class="hero-orb orb2"></div>
+  <div class="hero-inner">
+    <div class="hero-content">
+      <div class="hero-badge"><i class="fas fa-globe"></i> Global Career Training Centre</div>
+      <h1>Build <span>World-Class</span><br/>Skills. Work Abroad.</h1>
+      <p>Supreme Oaks Institute of Professional Studies equips you with certified, internationally recognized skills in caregiving, beauty, baking, computing, languages and more — with pathways to work in Denmark, Australia, Middle East, Canada, and Dubai.</p>
+      <div class="hero-btns">
+        <a href="#courses" class="btn-primary"><i class="fas fa-graduation-cap"></i> Explore Courses</a>
+        <a href="#contact" class="btn-outline"><i class="fas fa-phone"></i> Inquire Now</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-img-wrap">
+        <img src="https://www.luminafoundation.org/wp-content/uploads/2023/06/iStock-1303837036-800.jpg" alt="Students at Supreme Oaks"/>
+        <div class="hero-stat-cards">
+          <div class="stat-card">
+            <div class="stat-icon"><i class="fas fa-users"></i></div>
+            <div>
+              <div class="stat-num">100+</div>
+              <div class="stat-label">Graduates placed abroad</div>
+            </div>
+          </div>
+          <div class="stat-card orange">
+            <div class="stat-icon"><i class="fas fa-certificate"></i></div>
+            <div>
+              <div class="stat-num">9 Courses</div>
+              <div class="stat-label">Internationally certified</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── ABOUT ── -->
+<section id="about">
+  <div class="section-inner">
+    <div class="about-grid">
+      <div class="about-img fade-in">
+        <img src="https://cdn.standardmedia.co.ke/images/sunday/itanmnqnmbylitqp3l5b41d0351ae2a.jpg" alt="About Supreme Oaks"/>
+        <div class="about-img-badge">
+          <strong>1+</strong>
+          <span>Years of Excellence</span>
+        </div>
+      </div>
+      <div class="fade-in">
+        <div class="section-tag">About Us</div>
+        <h2 class="section-title">Who We <span>Are</span></h2>
+        <p class="section-sub">Supreme Oaks Institute of Professional Studies is a premier vocational training institution dedicated to transforming lives through skills that open international doors. We pride ourselves on quality, passion, and results.</p>
+        <div class="mv-cards">
+          <div class="mv-card">
+            <h4><i class="fas fa-bullseye" style="color:var(--sky)"></i> Our Mission</h4>
+            <p>To provide world-class vocational training that empowers learners with skills, confidence, and certification needed to thrive in local and global employment markets.</p>
+          </div>
+          <div class="mv-card vision">
+            <h4><i class="fas fa-eye" style="color:var(--orange)"></i> Our Vision</h4>
+            <p>To be the leading centre of excellence for practical skills training in Africa, with graduates recognized and employed worldwide.</p>
+          </div>
+        </div>
+        <h3 style="font-weight:700;margin-bottom:1rem;font-size:1rem;">Why Choose Us?</h3>
+        <ul class="why-list">
+          <li><i class="fas fa-globe"></i> International Standard Training</li>
+          <li><i class="fas fa-certificate"></i> Certification upon Course Completion</li>
+          <li><i class="fas fa-passport"></i> Visa and Travel Guidance</li>
+          <li><i class="fas fa-user-check"></i> Limited Vacancies Available</li>
+          <li><i class="fas fa-briefcase"></i> Attachments / Internships Available</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- WORKING ABROAD -->
+    <div style="margin-top:5rem;" class="fade-in">
+      <div class="section-header center">
+        <div class="section-tag orange">Global Opportunities</div>
+        <h2 class="section-title">Work <span>Abroad</span> With Us</h2>
+        <p class="section-sub">We guide our graduates toward rewarding employment opportunities in top destinations worldwide.</p>
+      </div>
+      <div class="abroad-grid">
+        <div class="abroad-card">
+          <img src="https://flagcdn.com/w160/dk.png" alt="Denmark Flag" class="abroad-flag-img"/>
+          <h4>Denmark</h4>
+          <p>Caregiver & hospitality roles with competitive salaries and excellent work-life balance.</p>
+        </div>
+        <div class="abroad-card">
+          <img src="https://flagcdn.com/w160/au.png" alt="Australia Flag" class="abroad-flag-img"/>
+          <h4>Australia</h4>
+          <p>Aged care, barista, and cooking professionals highly sought after across major cities.</p>
+        </div>
+        <div class="abroad-card">
+          <img src="https://flagcdn.com/w160/sa.png" alt="Saudi Arabia Flag" class="abroad-flag-img"/>
+          <h4>Middle East</h4>
+          <p>Growing demand for beauty, massage, and hospitality professionals in KSA and UAE.</p>
+        </div>
+        <div class="abroad-card">
+          <img src="https://flagcdn.com/w160/ca.png" alt="Canada Flag" class="abroad-flag-img"/>
+          <h4>Canada</h4>
+          <p>Wide opportunities for caregivers, bakers, and computer professionals with PR pathways.</p>
+        </div>
+        <div class="abroad-card">
+          <img src="https://flagcdn.com/w160/ae.png" alt="UAE Flag" class="abroad-flag-img"/>
+          <h4>Dubai</h4>
+          <p>Nail technicians, massage therapists, and bakers in luxury spas, hotels, and restaurants.</p>
+        </div>
+        <div class="abroad-card">
+          <img src="https://flagcdn.com/w160/de.png" alt="Germany Flag" class="abroad-flag-img"/>
+          <h4>Germany</h4>
+          <p>Language proficiency opens doors to technical and healthcare careers in Europe.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── COURSES ── -->
+<section id="courses">
+  <div class="section-inner">
+    <div class="section-header center fade-in">
+      <div class="section-tag">What We Offer</div>
+      <h2 class="section-title">Our <span>Courses</span></h2>
+      <p class="section-sub">Carefully crafted programmes designed to meet global industry standards and prepare you for real-world employment.</p>
+    </div>
+    <div class="courses-grid">
+      <div class="course-card fade-in" data-course="caregiver">
+        <img src="F:\SUPREME OAKS\care.jpg" alt="Caregiver" class="course-img"/>
+        <div class="course-body">
+          <h3>Caregiver</h3>
+          <p>Professional care training covering elderly care, patient support, and healthcare assistance techniques.</p>
+          <span class="course-tag">5 Months</span>
+          <button class="view-fees-btn"><i class="fas fa-table"></i> View Fees</button>
+        </div>
+      </div>
+      <div class="course-card fade-in" data-course="german">
+        <img src="F:\SUPREME OAKS\german.png" alt="German Language" class="course-img"/>
+        <div class="course-body">
+          <h3>German Language</h3>
+          <p>Comprehensive German language training focused on A1-B1 levels for career opportunities in Europe.</p>
+          <span class="course-tag">3 Months</span>
+          <button class="view-fees-btn"><i class="fas fa-table"></i> View Fees</button>
+        </div>
+      </div>
+      <div class="course-card fade-in" data-course="barista">
+        <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=600&q=80" alt="Barista" class="course-img"/>
+        <div class="course-body">
+          <h3>Barista</h3>
+          <p>Espresso mastery, latte art, coffee science, and café operations for local and international hospitality.</p>
+          <span class="course-tag">3 Months</span>
+          <button class="view-fees-btn"><i class="fas fa-table"></i> View Fees</button>
+        </div>
+      </div>
+      <div class="course-card fade-in" data-course="nail">
+        <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?w=600&q=80" alt="Nail Technology" class="course-img"/>
+        <div class="course-body">
+          <h3>Nail Technology</h3>
+          <p>Gel nails, acrylics, nail art designs, and salon hygiene standards to international beauty levels.</p>
+          <span class="course-tag">3 Months</span>
+          <button class="view-fees-btn"><i class="fas fa-table"></i> View Fees</button>
+        </div>
+      </div>
+      <div class="course-card fade-in" data-course="dreadlocks">
+        <img src="F:\SUPREME OAKS\dreadlocks.jpg" alt="Dreadlocks and Waxing" class="course-img"/>
+        <div class="course-body">
+          <h3>Dreadlocks & Waxing</h3>
+          <p>Dreadlock formation and maintenance, full-body waxing, and hair texturing techniques.</p>
+          <span class="course-tag">3 Months</span>
+          <button class="view-fees-btn"><i class="fas fa-table"></i> View Fees</button>
+        </div>
+      </div>
+      <div class="course-card fade-in" data-course="massage">
+        <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=600&q=80" alt="Body Massage" class="course-img"/>
+        <div class="course-body">
+          <h3>Body Massage</h3>
+          <p>Swedish, deep-tissue, and therapeutic massage techniques. Professional spa and wellness training.</p>
+          <span class="course-tag">3 Months</span>
+          <button class="view-fees-btn"><i class="fas fa-table"></i> View Fees</button>
+        </div>
+      </div>
+      <div class="course-card fade-in" data-course="baking">
+        <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=600&q=80" alt="Baking and Pastry" class="course-img"/>
+        <div class="course-body">
+          <h3>Baking & Pastry</h3>
+          <p>Artisan breads, pastries, cake decoration, and commercial baking for bakeries and hotel kitchens.</p>
+          <span class="course-tag">3 Months</span>
+          <button class="view-fees-btn"><i class="fas fa-table"></i> View Fees</button>
+        </div>
+      </div>
+      <div class="course-card fade-in" data-course="cooking">
+        <img src="F:\SUPREME OAKS\cooking.jpg" alt="Cooking Lessons" class="course-img"/>
+        <div class="course-body">
+          <h3>Cooking Lessons</h3>
+          <p>Culinary foundations, international cuisines, kitchen management, and food safety certification.</p>
+          <span class="course-tag">3 Months</span>
+          <button class="view-fees-btn"><i class="fas fa-table"></i> View Fees</button>
+        </div>
+      </div>
+      <div class="course-card fade-in" data-course="computer">
+        <img src="https://images.unsplash.com/photo-1531297484001-80022131f5a1?w=600&q=80" alt="Computer Packages" class="course-img"/>
+        <div class="course-body">
+          <h3>Computer Packages</h3>
+          <p>MS Office suite, internet skills, data entry, email, and digital literacy for modern workplace.</p>
+          <span class="course-tag">1 Month</span>
+          <button class="view-fees-btn"><i class="fas fa-table"></i> View Fees</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── FEES TABLE & BANK DETAILS ── -->
+<section id="fees">
+  <div class="section-inner">
+    <div class="section-header center fade-in">
+      <div class="section-tag">Fees Structure</div>
+      <h2 class="section-title">Course <span>Fees</span></h2>
+      <p class="section-sub">Transparent, affordable pricing. All fees are in Kenyan Shillings (KES). The fees MUST be paid by Monday of every week. All fees should be paid to school account ONLY and NO CASH is acceptable. Original M-PESA message must be shown to school receptionist for issuance of receipt.</p>
+    </div>
+
+    <!-- Bank Details -->
+    <div class="bank-details-box fade-in">
+      <h3><i class="fas fa-university"></i> Bank Payment Details</h3>
+      <div class="bank-grid">
+        <div class="bank-item">
+          <span class="bank-label">Paybill Number</span>
+          <span class="bank-value">400200</span>
+        </div>
+        <div class="bank-item">
+          <span class="bank-label">Account Number</span>
+          <span class="bank-value">1047056</span>
+        </div>
+        <div class="bank-item">
+          <span class="bank-label">Account Name</span>
+          <span class="bank-value">SUPREME OAKS INSTITUTE</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Fees Table -->
+    <div class="fees-wrapper fade-in">
+      <table>
+        <thead>
+          <tr>
+            <th>Course</th>
+            <th>Month 1</th>
+            <th>Month 2</th>
+            <th>Month 3</th>
+            <th>Month 4 (Attachment)</th>
+            <th>Month 5 (Attachment)</th>
+          </tr>
+        </thead>
+        <tbody id="feesTableBody"></tbody>
+        <tfoot>
+          <tr>
+            <td colspan="6">* Month 1 includes Registration, Lecture Card, Uniform (where applicable), and Attachment fees. Months 2 & 3 are Monthly Tuition only. Months 4 & 5 are Attachment months for Caregiver. Fees subject to change.</td>
+          </tr>
+        </tfoot>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ── NEWS ── -->
+<section id="news">
+  <div class="section-inner">
+    <div class="section-header center fade-in">
+      <div class="section-tag">Latest Updates</div>
+      <h2 class="section-title">News & <span>Events</span></h2>
+      <p class="section-sub">Stay up to date with latest happenings, announcements, and stories from Supreme Oaks Institute.</p>
+    </div>
+    <div class="news-grid">
+      <div class="news-card fade-in">
+        <img src="F:\SUPREME OAKS\SUPREME OAKS LOGO.jpeg" alt="New Intake"/>
+        <div class="news-body">
+          <div class="news-date"><i class="fas fa-calendar-alt"></i> January 2026</div>
+          <h3>New Intake Now Open – January Cohort</h3>
+          <p>We are pleased to announce that applications are now open for January 2026 intake. Limited slots available across all programmes.</p>
+        </div>
+      </div>
+      <div class="news-card fade-in">
+        <img src="F:\SUPREME OAKS\graduate.jpg" alt="Graduation"/>
+        <div class="news-body">
+          <div class="news-date"><i class="fas fa-calendar-alt"></i> December 2025</div>
+          <h3>Graduation Ceremony – Class of 2025</h3>
+          <p>Over 80 students received their internationally recognized certificates at our annual graduation ceremony held in Nairobi.</p>
+        </div>
+      </div>
+      <div class="news-card fade-in">
+        <img src="F:\SUPREME OAKS\student.jpg" alt="Work abroad"/>
+        <div class="news-body">
+          <div class="news-date"><i class="fas fa-calendar-alt"></i> January 2026</div>
+          <h3>Graduates Secure Jobs in Denmark</h3>
+          <p>Our caregiver graduates have successfully been placed in Denmark through our international placement programme.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── FAQ ── -->
+<section id="faq">
+  <div class="section-inner">
+    <div class="section-header center fade-in">
+      <div class="section-tag">FAQ's</div>
+      <h2 class="section-title">Frequently Asked <span>Questions</span></h2>
+      <p class="section-sub">Have questions? We've answered most common ones below. Feel free to contact us for anything else.</p>
+    </div>
+    <div class="faq-list fade-in">
+      <div class="faq-item">
+        <div class="faq-q">What qualifications do I need to enrol? <i class="fas fa-chevron-down"></i></div>
+        <div class="faq-a"><div class="faq-a-inner">Most of our courses require a minimum of KCSE (Form 4) certificate or equivalent. Some practical courses such as Nail Technology and Body Massage are open to candidates with primary education. Contact our admissions team for specific requirements per course.</div></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Are certificates internationally recognised? <i class="fas fa-chevron-down"></i></div>
+        <div class="faq-a"><div class="faq-a-inner">Yes. Our certificates are accredited to international vocational standards and are recognized by employers in Denmark, Australia, Canada, Dubai, and Middle East. We partner with international bodies to ensure your qualification opens doors globally.</div></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Do you help with visa and travel arrangements? <i class="fas fa-chevron-down"></i></div>
+        <div class="faq-a"><div class="faq-a-inner">Absolutely. We provide dedicated Visa and Travel Guidance as part of our graduate support programme. Our team works closely with embassies and recruitment agencies abroad to assist qualified graduates with documentation, application processes, and pre-departure briefings.</div></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Can I pay fees in instalments? <i class="fas fa-chevron-down"></i></div>
+        <div class="faq-a"><div class="faq-a-inner">Yes. Our fee structure is broken down into monthly payments to make training accessible. You pay a one-time registration fee at enrolment, followed by monthly tuition instalments. Special arrangements can be discussed with admissions office.</div></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">How long does each course take? <i class="fas fa-chevron-down"></i></div>
+        <div class="faq-a"><div class="faq-a-inner">Our courses vary in duration. Caregiver is 5 months, Computer Packages is 1 month, and most other vocational courses are 3 months. Classes run Monday to Friday with both morning and afternoon sessions available.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── CONTACT ── -->
+<section id="contact">
+  <div class="section-inner">
+    <div class="contact-grid">
+      <div class="fade-in">
+        <div class="section-tag">Get In Touch</div>
+        <h2 class="section-title">Contact <span>Us</span></h2>
+        <p class="section-sub">Ready to start your journey? Reach out to our admissions team today. Limited vacancies — act fast!</p>
+        <div class="contact-info">
+          <div class="contact-item">
+            <div class="contact-item-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div>
+              <h5>Location</h5>
+              <p>Wangige town, Getathuru road, Patience Apartment Next to Equity Afya</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon"><i class="fas fa-phone"></i></div>
+            <div>
+              <h5>Phone / WhatsApp</h5>
+              <p>0746936667</p><p>0722118016</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon"><i class="fas fa-envelope"></i></div>
+            <div>
+              <h5>Email</h5>
+              <p>supremeoaksinstitute@gmail.com</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon"><i class="fas fa-clock"></i></div>
+            <div>
+              <h5>Office Hours</h5>
+              <p>Mon – Fri: 8:00 AM – 5:00 PM</p>
+            </div>
+          </div>
+        </div>
+        <div class="social-row">
+          <a href="#" class="social-btn fb" title="Facebook" rel="noopener noreferrer"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="social-btn wa" title="WhatsApp" rel="noopener noreferrer"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="contact-form fade-in">
+        <h3 style="font-family:'Playfair Display',serif;font-size:1.4rem;margin-bottom:1.5rem;color:var(--black)">Send Us a Message</h3>
+        <form id="contactForm" autocomplete="off">
+          <div class="form-row">
+            <div class="form-group">
+              <label>First Name *</label>
+              <input type="text" name="firstname" placeholder="Your first name" required/>
+            </div>
+            <div class="form-group">
+              <label>Last Name *</label>
+              <input type="text" name="lastname" placeholder="Your last name" required/>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Email Address *</label>
+            <input type="email" name="email" placeholder="your@email.com" required/>
+          </div>
+          <div class="form-group">
+            <label>Phone Number</label>
+            <input type="tel" name="phone" placeholder="+254 700 000 000"/>
+          </div>
+          <div class="form-group">
+            <label>Course of Interest</label>
+            <select name="course">
+              <option value="">-- Select a course --</option>
+              <option>Caregiver</option>
+              <option>German Language</option>
+              <option>Barista</option>
+              <option>Nail Technology</option>
+              <option>Dreadlocks & Waxing</option>
+              <option>Body Massage</option>
+              <option>Baking & Pastry</option>
+              <option>Cooking Lessons</option>
+              <option>Computer Packages</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Message</label>
+            <textarea name="message" placeholder="Tell us about yourself or ask any questions..."></textarea>
+          </div>
+          <button type="submit" class="submit-btn">Send Message <i class="fas fa-paper-plane" style="margin-left:8px"></i></button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MAP BAR -->
+<div class="map-bar">
+  <p><i class="fas fa-map-marker-alt"></i> Supreme Oaks Institute, Nairobi, Kenya — <a href="https://maps.google.com" target="_blank" rel="noopener noreferrer" style="color:var(--sky-dark);font-weight:700;">View on Google Maps</a></p>
+</div>
+
+<!-- ── FOOTER ── -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-about">
+      <a href="#home" class="logo" style="gap:10px;">
+        <div class="logo-text">
+          <span class="logo-name" style="font-size:1rem;">SUPREME OAKS INSTITUTE</span>
+          <span class="logo-tag">Of Professional Studies</span>
+        </div>
+      </a>
+      <p>Empowering individuals with globally recognized skills and international career pathways across 9 professional courses.</p>
+    </div>
+    <div class="footer-col">
+      <h5>Quick Links</h5>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#courses">Courses</a></li>
+        <li><a href="#fees">Fees Structure</a></li>
+        <li><a href="#news">News</a></li>
+        <li><a href="#faq">FAQ's</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Our Courses</h5>
+      <ul>
+        <li><a href="#courses">Caregiver</a></li>
+        <li><a href="#courses">German Language</a></li>
+        <li><a href="#courses">Barista</a></li>
+        <li><a href="#courses">Nail Technology</a></li>
+        <li><a href="#courses">Dreadlocks & Waxing</a></li>
+        <li><a href="#courses">Body Massage</a></li>
+        <li><a href="#courses">Baking & Pastry</a></li>
+        <li><a href="#courses">Cooking Lessons</a></li>
+        <li><a href="#courses">Computer Packages</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Contact</h5>
+      <ul>
+        <li><a href="#">Nairobi, Kenya</a></li>
+        <li><a href="tel:+254746936667">0746936667</a></li>
+        <li><a href="mailto:supremeoaksinstitute@gmail.com">supremeoaksinstitute@gmail.com</a></li>
+        <li><a href="#">Mon–Fri: 8am – 5pm</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 Supreme Oaks Institute. All rights reserved.</span>
+    <span>Built for global careers | <a href="#contact">Admissions Open</a> | <a href="#" id="adminTrigger" style="color:rgba(255,255,255,0.3);font-size:0.75rem;">&#x1F512;</a></span>
+  </div>
+</footer>
+
+<!-- BACK TO TOP -->
+<button id="back-top" title="Back to top"><i class="fas fa-chevron-up"></i></button>
+
+<!-- TOAST -->
+<div class="toast" id="toast">Message sent! We'll be in touch soon.</div>
+
+<!-- ── FEES MODAL ── -->
+<div class="modal-overlay" id="feesModal">
+  <div class="modal-box" id="modalBox">
+    <div class="modal-header">
+      <div class="modal-header-left">
+        <div class="modal-title">
+          <h3 id="modalCourseName">Course Name</h3>
+          <p>Fees Breakdown by Month</p>
+        </div>
+      </div>
+      <button class="modal-close" id="modalClose" aria-label="Close Modal"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="modal-body">
+      <div class="modal-summary">
+        <div class="summary-card">
+          <div class="s-label">Duration</div>
+          <div class="s-val" id="sumDuration">0 Months</div>
+        </div>
+      </div>
+      <div class="modal-table-wrap">
+        <table class="modal-table">
+          <thead>
+            <tr>
+              <th>Fee Item</th>
+              <th style="text-align:right;">Amount (KES)</th>
+            </tr>
+          </thead>
+          <tbody id="modalTableBody"></tbody>
+        </table>
+      </div>
+      <div class="modal-note">
+        <i class="fas fa-info-circle"></i>
+        <span id="modalNoteText"></span>
+      </div>
+      <a href="#contact" class="modal-enrol-btn" id="modalEnrolBtn">
+        <i class="fas fa-paper-plane"></i> Enquire & Enrol Now
+      </a>
+    </div>
+  </div>
+</div>
+
+<script>
+// ═══════════════════════════════════════════════════════════════════
+//  FEES DATA — EDIT ANY NUMBER HERE TO UPDATE THE ENTIRE WEBSITE
+//  All amounts are in Kenyan Shillings (KES).
+//
+//  STRUCTURE PER COURSE:
+//    name             — Display name shown on site
+//    duration         — Total months (1–5)
+//    reg              — Registration fee, one-off, paid Month 1
+//    lecture          — Lecture card fee, one-off. Set 0 to remove.
+//    uniform          — Uniform fee, one-off. Set 0 to remove.
+//    attachment       — Attachment fee, one-off. Set 0 to remove.
+//    tuition          — Array of tuition amounts, one per month.
+//                       tuition[0] = Month 1 tuition
+//                       tuition[1] = Month 2 tuition
+//                       tuition[2] = Month 3 tuition  ...and so on.
+//                       For attachment months, put 0 (shown as "Attachment").
+//    attachmentMonths — Which month numbers are attachment (no tuition shown).
+//                       E.g. [4, 5] → months 4 and 5 are attachment periods.
+//
+//  HOW TO EDIT:
+//    Change any number. The fees table, pop-up breakdowns, and all
+//    totals recalculate automatically when you save and refresh.
+//    You can also use the in-browser Admin → Edit Fees panel.
+// ═══════════════════════════════════════════════════════════════════
+
+const DEFAULT_FEES = {
+  caregiver: {
+    name: 'Caregiver',
+    duration: 5,
+    reg: 2000,          // Registration fee
+    lecture: 400,       // Lecture card fee
+    uniform: 3000,      // Uniform fee (set 0 to remove)
+    attachment: 10000,  // Attachment fee (set 0 to remove)
+    //         Month:  1       2       3       4  5
+    tuition:        [23500,  23250,  23250,   0,  0],
+    attachmentMonths: [4, 5]
+  },
+  german: {
+    name: 'German Language',
+    duration: 3,
+    reg: 2000,
+    lecture: 400,
+    uniform: 0,
+    attachment: 0,
+    //         Month:  1       2       3
+    tuition:        [24600,  24000,  24000],
+    attachmentMonths: []
+  },
+  barista: {
+    name: 'Barista',
+    duration: 3,
+    reg: 2000,
+    lecture: 400,
+    uniform: 0,
+    attachment: 0,
+    //         Month:  1       2       3
+    tuition:        [24600,  24000,  24000],
+    attachmentMonths: []
+  },
+  nail: {
+    name: 'Nail Technology',
+    duration: 3,
+    reg: 2000,
+    lecture: 400,
+    uniform: 0,
+    attachment: 0,
+    //         Month:  1      2      3
+    tuition:        [8000,  7600,  7600],
+    attachmentMonths: []
+  },
+  dreadlocks: {
+    name: 'Dreadlocks & Waxing',
+    duration: 3,
+    reg: 2000,
+    lecture: 400,
+    uniform: 0,
+    attachment: 0,
+    //         Month:  1      2      3
+    tuition:        [8000,  7600,  7600],
+    attachmentMonths: []
+  },
+  massage: {
+    name: 'Body Massage',
+    duration: 3,
+    reg: 2000,
+    lecture: 400,
+    uniform: 0,
+    attachment: 0,
+    //         Month:  1      2      3
+    tuition:        [8000,  7600,  7000],
+    attachmentMonths: []
+  },
+  baking: {
+    name: 'Baking & Pastry',
+    duration: 3,
+    reg: 2000,
+    lecture: 400,
+    uniform: 0,
+    attachment: 0,
+    //         Month:  1      2      3
+    tuition:        [8000,  7600,  7000],
+    attachmentMonths: []
+  },
+  cooking: {
+    name: 'Cooking Lessons',
+    duration: 3,
+    reg: 2000,
+    lecture: 400,
+    uniform: 0,
+    attachment: 0,
+    //         Month:  1       2       3
+    tuition:        [4100,  3500,  3000],
+    attachmentMonths: []
+  },
+  computer: {
+    name: 'Computer Packages',
+    duration: 1,
+    reg: 1500,
+    lecture: 0,
+    uniform: 0,
+    attachment: 0,
+    //         Month:  1
+    tuition:        [2500],
+    attachmentMonths: []
+  }
+};
+
+// Live working copy — modified by admin editor
+let feesData = JSON.parse(JSON.stringify(DEFAULT_FEES));
+
+// ── HELPERS ──
+const fmt = n => 'KES ' + Number(n).toLocaleString();
+
+// Month 1 column total = all one-off fees + month 1 tuition
+function calcMonth1Total(d) {
+  return d.reg + d.lecture + d.uniform + d.attachment + (d.tuition[0] || 0);
+}
+
+// Get tuition for month i (1-based). Returns 0 if attachment or out of range.
+function getTuition(d, monthNum) {
+  if (d.attachmentMonths.includes(monthNum)) return 0;
+  return d.tuition[monthNum - 1] || 0;
+}
+
+// ── RENDER MAIN FEES TABLE ──
+function renderFeesTable() {
+  const tableBody = document.getElementById('feesTableBody');
+  tableBody.innerHTML = '';
+  Object.keys(feesData).forEach(key => {
+    const d = feesData[key];
+    let rowHTML = `<td>${d.name}</td>`;
+    // Month 1 — includes all one-off fees
+    rowHTML += `<td>${fmt(calcMonth1Total(d))}</td>`;
+    // Months 2–5
+    for (let i = 2; i <= 5; i++) {
+      if (i > d.duration) {
+        rowHTML += `<td>—</td>`;
+      } else if (d.attachmentMonths.includes(i)) {
+        rowHTML += `<td style="color:var(--orange-dark);font-weight:600;">Attachment</td>`;
+      } else {
+        rowHTML += `<td>${fmt(d.tuition[i - 1] || 0)}</td>`;
+      }
+    }
+    const tr = document.createElement('tr');
+    tr.innerHTML = rowHTML;
+    tableBody.appendChild(tr);
+  });
+}
+
+// ── FEES MODAL ──
+function openModal(courseKey) {
+  const d = feesData[courseKey];
+  if (!d) return;
+
+  document.getElementById('modalCourseName').textContent = d.name;
+  document.getElementById('sumDuration').textContent = d.duration + (d.duration > 1 ? ' Months' : ' Month');
+
+  const tbody = document.getElementById('modalTableBody');
+  tbody.innerHTML = '';
+
+  const addHeaderRow = (label) => {
+    const tr = document.createElement('tr');
+    tr.className = 'month-header';
+    tr.innerHTML = `<td colspan="2">${label}</td>`;
+    tbody.appendChild(tr);
+  };
+  const addRow = (label, amount) => {
+    const tr = document.createElement('tr');
+    tr.innerHTML = `<td>${label}</td><td class="fee-val">${fmt(amount)}</td>`;
+    tbody.appendChild(tr);
+  };
+  const addTotalRow = (amount) => {
+    const tr = document.createElement('tr');
+    tr.className = 'month-total';
+    tr.innerHTML = `<td><strong>Month Total</strong></td><td class="fee-val"><strong>${fmt(amount)}</strong></td>`;
+    tbody.appendChild(tr);
+  };
+
+  // Month 1
+  addHeaderRow('Month 1 — Enrolment & First Tuition');
+  addRow('Registration Fee (One-off)', d.reg);
+  if (d.lecture > 0)    addRow('Lecture Card (One-off)', d.lecture);
+  if (d.uniform > 0)    addRow('Uniform Fee (One-off)', d.uniform);
+  if (d.attachment > 0) addRow('Attachment Fee (One-off)', d.attachment);
+  addRow('Monthly Tuition', d.tuition[0] || 0);
+  addTotalRow(calcMonth1Total(d));
+
+  // Months 2–5
+  for (let i = 2; i <= d.duration; i++) {
+    if (d.attachmentMonths.includes(i)) {
+      addHeaderRow(`Month ${i} — Attachment Period`);
+      const tr = document.createElement('tr');
+      const note = i > 3 ? ' Attachment fee covered in Month 1.' : '';
+      tr.innerHTML = `<td colspan="2" style="color:var(--orange-dark);font-style:italic;font-size:0.85rem;">Attachment period — no additional fee payable.${note}</td>`;
+      tbody.appendChild(tr);
+    } else {
+      const tuitionAmt = d.tuition[i - 1] || 0;
+      addHeaderRow(`Month ${i} — Tuition`);
+      addRow('Monthly Tuition', tuitionAmt);
+      addTotalRow(tuitionAmt);
+    }
+  }
+
+  let note = 'Registration, Lecture Card, Uniform, and Attachment fees are one-time charges paid in Month 1. ';
+  if (d.attachmentMonths.length > 0) {
+    note += `Months ${d.attachmentMonths.join(' & ')} are attachment/internship periods with no additional fee.`;
+  }
+  document.getElementById('modalNoteText').textContent = note;
+  document.getElementById('feesModal').classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+
+function closeModal() {
+  document.getElementById('feesModal').classList.remove('open');
+  document.body.style.overflow = '';
+}
+
+document.querySelectorAll('.view-fees-btn').forEach(btn => {
+  btn.addEventListener('click', (e) => {
+    e.stopPropagation();
+    openModal(btn.closest('.course-card').dataset.course);
+  });
+});
+document.getElementById('modalClose').addEventListener('click', closeModal);
+document.getElementById('feesModal').addEventListener('click', e => { if (e.target === document.getElementById('feesModal')) closeModal(); });
+document.getElementById('modalEnrolBtn').addEventListener('click', closeModal);
+
+// ── HAMBURGER ──
+const hamburger = document.getElementById('hamburger');
+const mobileMenu = document.getElementById('mobileMenu');
+hamburger.addEventListener('click', () => mobileMenu.classList.toggle('open'));
+mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => mobileMenu.classList.remove('open')));
+
+// ── ACTIVE NAV ON SCROLL ──
+const sections = document.querySelectorAll('section[id], div[id]');
+const navLinks = document.querySelectorAll('.nav-links a');
+window.addEventListener('scroll', () => {
+  let current = '';
+  sections.forEach(s => { if (window.scrollY >= s.offsetTop - 100) current = s.id; });
+  navLinks.forEach(a => {
+    a.classList.remove('active');
+    if (a.getAttribute('href') === '#' + current) a.classList.add('active');
+  });
+});
+
+// ── BACK TO TOP ──
+const backTop = document.getElementById('back-top');
+window.addEventListener('scroll', () => backTop.classList.toggle('visible', window.scrollY > 400));
+backTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+// ── FAQ ──
+document.querySelectorAll('.faq-q').forEach(q => {
+  q.addEventListener('click', () => {
+    const item = q.parentElement;
+    const isOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+    if (!isOpen) item.classList.add('open');
+  });
+});
+
+// ── CONTACT FORM ──
+const form = document.getElementById('contactForm');
+form.addEventListener('submit', e => {
+  e.preventDefault();
+  const inputs = form.querySelectorAll('input, textarea');
+  let isValid = true;
+  inputs.forEach(input => { if (input.hasAttribute('required') && !input.value.trim()) isValid = false; });
+  if (isValid) { showToast('Message sent! We\'ll be in touch soon.'); form.reset(); }
+});
+
+// ── FADE IN OBSERVER ──
+const fadeEls = document.querySelectorAll('.fade-in');
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(en => { if (en.isIntersecting) { en.target.classList.add('visible'); observer.unobserve(en.target); } });
+}, { threshold: 0.1 });
+fadeEls.forEach(el => observer.observe(el));
+
+// ── TOAST ──
+function showToast(msg) {
+  const toast = document.getElementById('toast');
+  toast.textContent = msg;
+  toast.style.background = 'var(--sky-dark)';
+  toast.classList.add('show');
+  setTimeout(() => toast.classList.remove('show'), 3500);
+}
+
+// ─────────────────────────────────────────────────
+// ── ADMIN AUTH ──
+// ─────────────────────────────────────────────────
+const ADMIN_SECRET = 'SupremeOaks@Admin2026'; // ← Change this to your password
+
+let adminUnlocked = false;
+
+const adminOverlay   = document.getElementById('adminOverlay');
+const adminEditBar   = document.getElementById('adminEditBar');
+const adminTrigger   = document.getElementById('adminTrigger');
+const adminPassword  = document.getElementById('adminPassword');
+const adminError     = document.getElementById('adminError');
+const adminLoginBtn  = document.getElementById('adminLoginBtn');
+const adminCancelBtn = document.getElementById('adminCancelBtn');
+const adminLogoutBtn = document.getElementById('adminLogoutBtn');
+
+function openAdminModal() {
+  adminPassword.value = ''; adminError.textContent = '';
+  adminOverlay.classList.add('open');
+  setTimeout(() => adminPassword.focus(), 300);
+}
+function closeAdminModal() { adminOverlay.classList.remove('open'); }
+function unlockAdmin() {
+  adminUnlocked = true; closeAdminModal();
+  adminEditBar.classList.add('visible');
+  showToast('Admin mode unlocked. Click "Edit Fees" to update figures.');
+}
+function lockAdmin() {
+  adminUnlocked = false;
+  adminEditBar.classList.remove('visible');
+  closeFeesEditor();
+  showToast('Admin mode locked.');
+}
+
+adminTrigger.addEventListener('click', e => { e.preventDefault(); adminUnlocked ? lockAdmin() : openAdminModal(); });
+adminLoginBtn.addEventListener('click', () => {
+  if (adminPassword.value === ADMIN_SECRET) { unlockAdmin(); }
+  else { adminError.textContent = 'Incorrect password. Access denied.'; adminPassword.value = ''; adminPassword.focus(); }
+});
+adminPassword.addEventListener('keydown', e => { if (e.key === 'Enter') adminLoginBtn.click(); });
+adminCancelBtn.addEventListener('click', closeAdminModal);
+adminOverlay.addEventListener('click', e => { if (e.target === adminOverlay) closeAdminModal(); });
+adminLogoutBtn.addEventListener('click', lockAdmin);
+
+// ─────────────────────────────────────────────────
+// ── FEES EDITOR — per-month tuition fields ──
+// ─────────────────────────────────────────────────
+const feesEditorOverlay = document.getElementById('feesEditorOverlay');
+const editorTabsEl      = document.getElementById('editorTabs');
+const editorPanelsEl    = document.getElementById('editorPanels');
+let activeEditorKey     = null;
+
+const ONE_OFF_FIELDS = [
+  { key: 'reg',        label: 'Registration Fee',  hint: 'One-off, paid Month 1.' },
+  { key: 'lecture',    label: 'Lecture Card Fee',  hint: 'One-off. Set 0 to remove.' },
+  { key: 'uniform',    label: 'Uniform Fee',        hint: 'One-off. Set 0 to remove.' },
+  { key: 'attachment', label: 'Attachment Fee',     hint: 'One-off. Set 0 to remove.' },
+];
+
+function buildFeesEditor() {
+  editorTabsEl.innerHTML = '';
+  editorPanelsEl.innerHTML = '';
+
+  Object.keys(feesData).forEach((key, idx) => {
+    const d = feesData[key];
+
+    // ── Tab ──
+    const tab = document.createElement('button');
+    tab.className = 'editor-tab' + (idx === 0 ? ' active' : '');
+    tab.textContent = d.name;
+    tab.dataset.key = key;
+    tab.addEventListener('click', () => switchEditorTab(key));
+    editorTabsEl.appendChild(tab);
+
+    // ── Panel ──
+    const panel = document.createElement('div');
+    panel.className = 'editor-course-panel' + (idx === 0 ? ' active' : '');
+    panel.id = `editor-panel-${key}`;
+
+    // One-off fees section
+    const oneOffHTML = ONE_OFF_FIELDS.map(f => `
+      <div class="editor-field-group">
+        <label>${f.label}<span>${f.hint}</span></label>
+        <input type="number" min="0" step="100"
+          data-course="${key}" data-field="${f.key}" data-type="onoff"
+          value="${d[f.key]}"/>
+      </div>`).join('');
+
+    // Per-month tuition section — one input per month
+    const tuitionHTML = Array.from({length: d.duration}, (_, i) => {
+      const mNum = i + 1;
+      const isAttach = d.attachmentMonths.includes(mNum);
+      return `
+        <div class="editor-field-group">
+          <label>Month ${mNum} Tuition
+            <span>${isAttach ? '⚠ Marked as Attachment — tuition ignored' : 'KES amount for this month'}</span>
+          </label>
+          <input type="number" min="0" step="100"
+            data-course="${key}" data-field="tuition" data-month="${i}"
+            data-type="tuition"
+            value="${d.tuition[i] || 0}"
+            ${isAttach ? 'disabled style="opacity:0.4"' : ''}
+          />
+        </div>`;
+    }).join('');
+
+    // Attachment toggles
+    const monthBtns = Array.from({length: Math.min(d.duration, 5)}, (_, i) => {
+      const mNum = i + 1;
+      if (mNum === 1) return ''; // Month 1 can't be attachment
+      const isOn = d.attachmentMonths.includes(mNum);
+      return `<button class="attach-month-btn ${isOn ? 'on' : ''}"
+        data-course="${key}" data-month="${mNum}">Month ${mNum}</button>`;
+    }).join('');
+
+    panel.innerHTML = `
+      <div class="editor-panel-title">${d.name}</div>
+      <div class="editor-panel-sub">Edit figures below. All amounts in KES. The preview updates as you type.</div>
+
+      <div style="font-size:0.78rem;font-weight:700;text-transform:uppercase;letter-spacing:0.5px;color:var(--sky-dark);margin-bottom:0.6rem;">
+        <i class="fas fa-tag" style="margin-right:5px"></i>One-Off Fees (paid in Month 1)
+      </div>
+      <div class="editor-fields-grid" style="margin-bottom:1.5rem;">${oneOffHTML}</div>
+
+      <div style="font-size:0.78rem;font-weight:700;text-transform:uppercase;letter-spacing:0.5px;color:var(--sky-dark);margin-bottom:0.6rem;">
+        <i class="fas fa-calendar-alt" style="margin-right:5px"></i>Monthly Tuition — Each Month Has Its Own Amount
+      </div>
+      <div class="editor-fields-grid" style="margin-bottom:1.2rem;">${tuitionHTML}</div>
+
+      <div class="editor-attachment-row" style="margin-bottom:1.5rem;">
+        <label>Attachment Months (no tuition):</label>
+        ${monthBtns || '<span style="font-size:0.8rem;color:var(--gray);">N/A — single-month course</span>'}
+        <span style="font-size:0.76rem;color:var(--gray);margin-left:0.5rem;">Click to toggle</span>
+      </div>
+
+      <div class="editor-preview-box">
+        <div class="editor-preview-title"><i class="fas fa-eye" style="margin-right:5px"></i>Live Preview — All Months</div>
+        <div class="editor-preview-rows" id="preview-${key}"></div>
+      </div>
+    `;
+    editorPanelsEl.appendChild(panel);
+  });
+
+  activeEditorKey = Object.keys(feesData)[0];
+
+  // Bind one-off fields
+  editorPanelsEl.querySelectorAll('input[data-type="onoff"]').forEach(inp => {
+    inp.addEventListener('input', () => {
+      feesData[inp.dataset.course][inp.dataset.field] = parseInt(inp.value) || 0;
+      renderPreview(inp.dataset.course);
+    });
+  });
+
+  // Bind tuition fields
+  editorPanelsEl.querySelectorAll('input[data-type="tuition"]').forEach(inp => {
+    inp.addEventListener('input', () => {
+      const course = inp.dataset.course;
+      const idx    = parseInt(inp.dataset.month);
+      feesData[course].tuition[idx] = parseInt(inp.value) || 0;
+      renderPreview(course);
+    });
+  });
+
+  // Bind attachment toggles
+  editorPanelsEl.querySelectorAll('.attach-month-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const course = btn.dataset.course;
+      const month  = parseInt(btn.dataset.month);
+      const arr    = feesData[course].attachmentMonths;
+      const pos    = arr.indexOf(month);
+      if (pos === -1) arr.push(month); else arr.splice(pos, 1);
+      arr.sort((a,b) => a-b);
+      // Rebuild panel to refresh disabled states on tuition inputs
+      buildFeesEditor();
+      switchEditorTab(course);
+    });
+  });
+
+  Object.keys(feesData).forEach(k => renderPreview(k));
+}
+
+function renderPreview(key) {
+  const d  = feesData[key];
+  const el = document.getElementById(`preview-${key}`);
+  if (!el) return;
+
+  let html = '';
+  let grandTotal = 0;
+
+  for (let i = 1; i <= d.duration; i++) {
+    const isAttach = d.attachmentMonths.includes(i);
+    let mTotal = 0;
+
+    if (i === 1) {
+      mTotal = calcMonth1Total(d);
+      html += `<div style="font-size:0.72rem;font-weight:700;text-transform:uppercase;color:var(--sky-dark);padding:6px 0 2px;">Month 1 — Enrolment</div>`;
+      if (d.reg > 0)        html += `<div class="editor-preview-row"><span>Registration</span><span>${fmt(d.reg)}</span></div>`;
+      if (d.lecture > 0)    html += `<div class="editor-preview-row"><span>Lecture Card</span><span>${fmt(d.lecture)}</span></div>`;
+      if (d.uniform > 0)    html += `<div class="editor-preview-row"><span>Uniform</span><span>${fmt(d.uniform)}</span></div>`;
+      if (d.attachment > 0) html += `<div class="editor-preview-row"><span>Attachment Fee</span><span>${fmt(d.attachment)}</span></div>`;
+      html += `<div class="editor-preview-row"><span>Tuition</span><span>${fmt(d.tuition[0]||0)}</span></div>`;
+    } else if (isAttach) {
+      html += `<div style="font-size:0.72rem;font-weight:700;text-transform:uppercase;color:var(--orange);padding:6px 0 2px;">Month ${i} — Attachment</div>`;
+      html += `<div class="editor-preview-row"><span style="font-style:italic;color:var(--gray);">No fee payable</span><span>—</span></div>`;
+    } else {
+      mTotal = d.tuition[i-1] || 0;
+      html += `<div style="font-size:0.72rem;font-weight:700;text-transform:uppercase;color:var(--sky-dark);padding:6px 0 2px;">Month ${i}</div>`;
+      html += `<div class="editor-preview-row"><span>Tuition</span><span>${fmt(mTotal)}</span></div>`;
+    }
+
+    if (!isAttach) {
+      html += `<div class="editor-preview-row" style="font-weight:700;border-top:1px solid var(--border);">
+        <span>Month ${i} Total</span><span style="color:var(--orange-dark);">${fmt(mTotal)}</span></div>`;
+      grandTotal += mTotal;
+    }
+  }
+
+  html += `<div class="editor-preview-row" style="font-weight:800;font-size:0.95rem;border-top:2px solid var(--orange);margin-top:4px;padding-top:6px;">
+    <span>COURSE GRAND TOTAL</span><span style="color:var(--orange-dark);">${fmt(grandTotal)}</span></div>`;
+
+  el.innerHTML = html;
+}
+
+function switchEditorTab(key) {
+  activeEditorKey = key;
+  editorTabsEl.querySelectorAll('.editor-tab').forEach(t => t.classList.toggle('active', t.dataset.key === key));
+  editorPanelsEl.querySelectorAll('.editor-course-panel').forEach(p => p.classList.toggle('active', p.id === `editor-panel-${key}`));
+}
+
+function openFeesEditor() {
+  if (!adminUnlocked) return;
+  buildFeesEditor();
+  feesEditorOverlay.classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+function closeFeesEditor() {
+  feesEditorOverlay.classList.remove('open');
+  document.body.style.overflow = '';
+}
+
+document.getElementById('openFeesEditorBtn').addEventListener('click', openFeesEditor);
+document.getElementById('feesEditorClose').addEventListener('click', closeFeesEditor);
+feesEditorOverlay.addEventListener('click', e => { if (e.target === feesEditorOverlay) closeFeesEditor(); });
+
+document.getElementById('editorApplyBtn').addEventListener('click', () => {
+  renderFeesTable();
+  closeFeesEditor();
+  showToast('✓ Fees updated successfully!');
+});
+
+document.getElementById('editorResetBtn').addEventListener('click', () => {
+  if (confirm('Reset ALL fees to the original default values?')) {
+    feesData = JSON.parse(JSON.stringify(DEFAULT_FEES));
+    buildFeesEditor();
+    renderFeesTable();
+    showToast('Fees reset to defaults.');
+  }
+});
+
+// ── KEYBOARD ──
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') { closeModal(); closeAdminModal(); closeFeesEditor(); }
+  if (!adminUnlocked) {
+    if (e.key === 'F12' ||
+      (e.ctrlKey && e.shiftKey && ['I','J','C'].includes(e.key)) ||
+      (e.ctrlKey && ['u','s'].includes(e.key))) e.preventDefault();
+  }
+});
+document.addEventListener('contextmenu', e => { if (!adminUnlocked) e.preventDefault(); });
+
+// ── INIT ──
+renderFeesTable();
+</script>
+</body>
+</html>
